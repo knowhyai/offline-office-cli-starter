@@ -34,14 +34,15 @@ Wrote neutralized CSV to tasks-safe.csv
 
 ## Feature comparison
 
-| Feature | Free MIT Starter | Full Offline Pro Studio |
+| Feature | Free MIT Starter | Offline Office & Spreadsheet Power Kit v1.1 ($6) |
 | --- | --- | --- |
 | Presentations | Standalone 16:9 HTML in one editorial theme | Editable PowerPoint export with speaker notes and three themes |
 | Spreadsheets | Strict CSV audit and a formula-neutralized copy | Formula-driven XLSX merger |
 | Writing and charts | Markdown slide outline | Executive summarizer and publication SVG and PNG charts |
+| Languages (v1.1) | English CLI | Built-in 6-language offline UI (EN / 日本語 / 简体中文 / 繁體中文 / Español / Deutsch) |
 | Workflow | Two local commands | Multi-tab offline studio and four AI skills |
 
-[Free interactive browser demo](https://knowhy.itch.io/offline-office-power-kit) · [$12 Pro Kit on Gumroad](https://orientai.gumroad.com/l/offline-office-power-kit) · [Pro Kit on Ko-fi](https://ko-fi.com/s/f243096410) · [$39 8-in-1 Complete Bundle](https://orientai.gumroad.com/l/knowhy-complete-bundle)
+[Free interactive browser demo](https://knowhy.itch.io/offline-office-power-kit) · [$6 Full Kit v1.1 on Gumroad](https://orientai.gumroad.com/l/offline-office-power-kit) · [$6 on Ko-fi](https://ko-fi.com/s/f243096410) · [$19 8-in-1 Complete Bundle v1.1 (Save 51%)](https://orientai.gumroad.com/l/knowhy-complete-bundle) ([Ko-fi](https://ko-fi.com/s/416e113a4d) · [itch.io](https://itch.io/s/230808/knowhy-studio-complete-offline-bundle-8-in-1))
 
 ## License
 
