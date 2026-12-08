@@ -1,5 +1,7 @@
 # Offline Office CLI Starter
 
+> **Live browser demo & full guide (zero upload):** [https://skill.knowhy.net/skills/offline-office-power-kit/](https://skill.knowhy.net/skills/offline-office-power-kit/) · [All 12 Offline Skills](https://skill.knowhy.net/)
+
 Turn Markdown outlines into offline HTML slides and catch malformed CSV, duplicate records, and spreadsheet formula risks from your terminal.
 
 ![Outline-to-presentation preview in the Offline Office Power Kit](assets/preview.png)
